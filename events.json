@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "id": "holding-sandgate-pass",
+      "name": "Holding Sandgate Pass",
+      "start": "2026-11-12T15:59:00Z",
+      "end": "2026-11-19T18:00:00Z",
+      "message": "Win 7 times to earn Hawkbane"
+    }
+  ]
+}
